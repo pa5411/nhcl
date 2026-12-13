@@ -1,9 +1,21 @@
 name: Create News Post
+
 on:
   issues:
     types: [opened, edited]
+    
 jobs:
-  prints-hello-world:
+  Process-Issue:
+  
     runs-on: ubuntu-latest
+    
     steps:
-      - run: echo "hello world"
+    
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+          architecture: 'x64'
+          
+      - name: Run Script
+        run: python -c "import sys; print(sys.version)"
