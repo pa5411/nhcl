@@ -22,4 +22,6 @@ jobs:
           architecture: 'x64'
           
       - name: Run script
-        run: python ./scripts/event-news-poster.py
+        env:
+          BODY: ${{ github.event.comment.body }}
+        run: python ./.scripts/event-news-poster.py "$BODY"
