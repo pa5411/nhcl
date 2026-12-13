@@ -24,4 +24,4 @@ jobs:
       - name: Run script
         env:
           BODY: ${{ github.event.comment.body }}
-        run: python ./.scripts/event-news-poster.py "$BODY"
+        run: python .scripts/event-news-poster.py "$BODY"
