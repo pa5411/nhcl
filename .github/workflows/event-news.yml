@@ -8,13 +8,17 @@ jobs:
   Process-Issue:
   
     runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        shell: bash
     
     steps:
     
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          python-version: '3.15'
           architecture: 'x64'
           
       - name: Run Script
