@@ -11,6 +11,16 @@
 # ordered by weight from lowest to highest.
 
 [[main]]
+name = "Buy"
+weight = 1
+
+[[main]]
+name = "Buy Books via eBay ↗"
+parent="Buy"S
+url = "https://charity.ebay.co.uk/charity/i/North-Harrow-Community-Library/171636"
+weight = 1
+
+[[main]]
 name = "Donate"
 weight = 1
 
