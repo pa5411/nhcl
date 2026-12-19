@@ -17,7 +17,7 @@ weight = 1
 
 [[main]]
 name = "Buy"
-weight = 1
+weight = 3
 
 [[main]]
 name = "Buy Books via eBay 🔗"
@@ -27,7 +27,7 @@ weight = 1
 
 [[main]]
 name = "Donate"
-weight = 1
+weight = 4
 
 [[main]]
 name = "Donate via PayPal 🔗"
@@ -90,12 +90,12 @@ weight = 5
 [[main]]
 name = "Visit"
 pageRef = "Visit"
-weight = 3
+weight = 5
 
 [[main]]
 name = "About"
 pageRef = "About"
-weight = 4
+weight = 6
 
 #[[main]]
 #  name = "example sub-menu 1"
