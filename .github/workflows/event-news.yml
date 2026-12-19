@@ -15,6 +15,7 @@ jobs:
         with:
           sparse-checkout: |
             .scripts/event-news-poster.py
+            content/News/*
     
       - name: Set up Python
         uses: actions/setup-python@v5
