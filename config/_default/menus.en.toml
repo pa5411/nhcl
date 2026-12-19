@@ -11,6 +11,11 @@
 # ordered by weight from lowest to highest.
 
 [[main]]
+name = "News"
+pageRef = "News"
+weight = 1
+
+[[main]]
 name = "Buy"
 weight = 1
 
