@@ -15,7 +15,7 @@ name = "Buy"
 weight = 1
 
 [[main]]
-name = "Buy Books via eBay ↗"
+name = "Buy Books via eBay 🔗"
 parent="Buy"
 url = "https://charity.ebay.co.uk/charity/i/North-Harrow-Community-Library/171636"
 weight = 1
@@ -25,14 +25,13 @@ name = "Donate"
 weight = 1
 
 [[main]]
-name = "Donate via PayPal ↗"
+name = "Donate via PayPal 🔗"
 parent="Donate"
-pre = "paypal"
 url = "https://www.paypal.com/gb/fundraiser/charity/3228213"
 weight = 1
 
 [[main]]
-name = "Donate via Charities Aid Foundation ↗"
+name = "Donate via Charities Aid Foundation 🔗"
 parent="Donate"
 url = "https://cafdonate.cafonline.org/14577#!/DonationDetails"
 weight = 2
