@@ -6,17 +6,21 @@ on:
     
 jobs:
   Process-Issue:
+
+    permissions: 
+      contents: write
   
     runs-on: ubuntu-latest
     
     steps:
-      - name: Check out scripts in repo
+      - name: Check out scripts and news posts in repo
         uses: actions/checkout@v7
         with:
+          ref: main
           sparse-checkout: |
             .scripts
             content/News
-    
+  
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -30,3 +34,22 @@ jobs:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           BODY: ${{ github.event.issue.body }}
         run: python .scripts/event-news-poster.py "$ACTION" "$TITLE" "$ISSUE_NUMBER" "$BODY"
+    
+      - name: Commit files
+        env: 
+          ACTION: ${{ github.event.action }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          
+          git add content/News/
+
+          if ! git diff --cached --quiet; then
+            if [[ $ACTION == "opened" ]]; then
+              git commit -m "Create news post"
+            else
+              git commit -m "Edit news post"
+            fi
+            git push
+          fi
+
