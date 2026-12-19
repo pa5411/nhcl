@@ -24,5 +24,7 @@ jobs:
           
       - name: Run script
         env:
+          TITLE: ${{ github.event.issue.title }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
           BODY: ${{ github.event.issue.body }}
-        run: python .scripts/event-news-poster.py "$BODY"
+        run: python .scripts/event-news-poster.py "$TITLE" "$ISSUE_NUMBER" "$BODY"
