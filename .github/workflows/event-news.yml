@@ -6,6 +6,8 @@ on:
     
 jobs:
   Process-Issue:
+    if: |
+      github.actor == 'pa5411'
 
     permissions: 
       contents: write
