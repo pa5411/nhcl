@@ -62,7 +62,7 @@ data = response.json()
 if "errors" in data:
     raise RuntimeError(data["errors"])
 
-for task in data["data"]["project"]["workItems"]["nodes"\]:
+for task in data["data"]["project"]["workItems"]["nodes"]:
     print("Title:", task["title"])
     print("Description:", task["description"])
 
