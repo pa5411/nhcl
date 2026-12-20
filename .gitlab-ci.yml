@@ -28,7 +28,7 @@ variables:
   # THEME_URL: "github.com/adityatelange/hugo-PaperMod"
 
 default:
-  image: hugomods/hugo:0.172.2-exts
+  image: hugomods/hugo:exts-0.172.2
   before_script:
     - hugo version
     - apk add --no-cache go curl bash nodejs
