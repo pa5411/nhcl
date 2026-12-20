@@ -22,7 +22,10 @@ with tempfile.TemporaryDirectory() as tmpdirname:
 
     print("Check and download any files")
     args = ["gh", "release", "download", RELEASE_TAG, "--repo", REPO, "--dir", str(tempDir)]
-    subprocess.run(args, timeout=300, check=True)
+    result = subprocess.run(args, timeout=300, capture_output=True, text=True)
+
+    if result.returncode != 0 and "no assets to download" not in result.stderr:
+        raise subprocess.CalledProcessError(result.returncode, args, stderr=result.stderr)
 
     print("Check and create directory if needed")
     directory = Path(f"content/News/{RELEASE_ID}")
