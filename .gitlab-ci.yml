@@ -15,22 +15,14 @@ variables:
   # Set the build cache directory
   HUGO_CACHEDIR: ${CI_PROJECT_DIR}/.cache/hugo
 
-  # Set the repository clone and fetch strategy
-  GIT_DEPTH: 0
-  GIT_STRATEGY: clone
-  GIT_SUBMODULE_STRATEGY: recursive
-
-cache:
-  key: ${CI_COMMIT_REF_SLUG}
-  fallback_keys:
-    - ${CI_DEFAULT_BRANCH}
-  paths:
-    - .cache/hugo
-
 image:
   name: buildpack-deps:bookworm
 
 pages:
+  variables:
+    GIT_STRATEGY: clone
+    GIT_DEPTH: 0
+    GIT_SUBMODULE_STRATEGY: recursive
   stage: deploy
   script:
     - chmod a+x build.sh && ./build.sh
@@ -38,9 +30,19 @@ pages:
     paths:
       - public
   rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - when: manual
+  cache:
+    key: ${CI_COMMIT_REF_SLUG}
+    fallback_keys:
+      - ${CI_DEFAULT_BRANCH}
+    paths:
+      - .cache/hugo
 
 read_task:
+  variables:
+    GIT_STRATEGY: fetch
+    GIT_DEPTH: 1
+    GIT_SUBMODULE_STRATEGY: none
   stage: test
   image: python:3.12-slim
   script:
