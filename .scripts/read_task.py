@@ -32,6 +32,6 @@ if "errors" in data:
 
 print(data)
 
-for task in data["data"]["project"]["workItems"]["nodes"\]:
+for task in data["data"]["project"]["workItems"]["nodes"]:
     print("Title:", task["title"])
     print("Description:", task["description"])
