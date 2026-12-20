@@ -1,11 +1,11 @@
 name: Create News Post
 
 on:
-  issues:
-    types: [opened, edited]
+  release:
+    types: [published, edited]
     
 jobs:
-  Process-Issue:
+  Process-Release:
     if: |
       github.actor == 'pa5411'
 
@@ -28,14 +28,19 @@ jobs:
         with:
           python-version: '3.15'
           architecture: 'x64'
-          
+      
+      - name: Install dependencies
+        run: pip install pypdf Pillow
+
       - name: Run script
         env:
           ACTION: ${{ github.event.action }}
-          TITLE: ${{ github.event.issue.title }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
-          BODY: ${{ github.event.issue.body }}
-        run: python .scripts/event-news-poster.py "$ACTION" "$TITLE" "$ISSUE_NUMBER" "$BODY"
+          TITLE: ${{ github.event.release.name }}
+          RELEASE_ID: ${{ github.event.release.id }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          BODY: ${{ github.event.release.body }}
+          GH_TOKEN: ${{ github.token }}
+        run: python .scripts/event-news-poster.py
     
       - name: Commit files
         env: 
@@ -47,7 +52,7 @@ jobs:
           git add content/News/
 
           if ! git diff --cached --quiet; then
-            if [[ $ACTION == "opened" ]]; then
+            if [[ $ACTION == "published" ]]; then
               git commit -m "Create news post"
             else
               git commit -m "Edit news post"
