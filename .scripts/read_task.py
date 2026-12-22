@@ -1,6 +1,7 @@
 
 import os
 import requests
+from markdown_it import MarkdownIt
 
 token = os.environ["GITLAB_TOKEN"]
 
@@ -31,7 +32,12 @@ if "errors" in data:
     raise RuntimeError(data["errors"])
 
 print(data)
-
 for task in data["data"]["project"]["workItems"]["nodes"]:
+    mdtxt = task["description"]
     print("Title:", task["title"])
     print("Description:", task["description"])
+
+md = MarkdownIt()
+for token in md.parse(mdtxt):
+    print(token)
+    print()
