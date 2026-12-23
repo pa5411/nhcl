@@ -49,4 +49,6 @@ read_task:
     - pip install requests markdown-it-py beautifulsoup4 markdownify
     - python3 .scripts/read_task.py
   rules:
+    - if: '$CI_PIPELINE_SOURCE == "trigger"'
+      when: on_success
     - when: manual
