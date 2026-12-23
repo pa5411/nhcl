@@ -3,6 +3,7 @@ import os
 import requests
 from markdown_it import MarkdownIt
 from bs4 import BeautifulSoup
+from markdownify import markdownify
 
 token = os.environ["GITLAB_TOKEN"]
 
@@ -50,10 +51,12 @@ imgTags = soup.find_all('img')
 for tag in imgTags:
     if tag.has_attr("src"):
         imgLinks.append(tag["src"])
-    tag.decompose()
+    tag.decompose() # remove all images - to be pull at end of news post
 
 aTags = soup.find_all('a')
 for tag in aTags:
-    if tag.has_attr("src") and "uploads" in tag["src"] and "http" not in tag["src"]:
-        pageLinks.append(tag["src"])
-        tag.decompose()
+    if tag.has_attr("href") and "uploads" in tag["href"] and "http" not in tag["href"]:
+        pageLinks.append(tag["href"])
+        tag.decompose() # only remove attachment links - to be put at end of news post
+
+dw = markdownify(str(soup), heading_style='ATX')
