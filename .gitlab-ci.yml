@@ -46,7 +46,7 @@ read_task:
   stage: test
   image: python:3.12-slim
   script:
-    - pip install requests markdown-it-py
+    - pip install requests markdown-it-py beautifulsoup4
     - python3 .scripts/read_task.py
   rules:
     - when: manual
