@@ -1,0 +1,17 @@
+name: Process Google News Form
+
+on:
+  workflow_dispatch:
+    inputs:
+      submission_id:
+        description: "Google Forms submission ID"
+        required: true
+        type: string
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display submission ID
+        run: echo "Submission ID is ${{ inputs.submission_id }}"
