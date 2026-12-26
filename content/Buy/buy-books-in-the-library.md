@@ -1,5 +1,5 @@
 +++
-title = 'Buy Books In Library'
+title = 'Buy Books in the Library'
 date = 2026-12-26T07:07:07+01:00
 draft = false
 showAuthor = false
