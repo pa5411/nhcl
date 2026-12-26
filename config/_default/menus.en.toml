@@ -26,6 +26,12 @@ url = "https://charity.ebay.co.uk/charity/i/North-Harrow-Community-Library/17163
 weight = 1
 
 [[main]]
+name = "Buy Books"
+parent="Buy"
+pageref = "buy-books" 
+weight = 2
+
+[[main]]
 name = "Donate"
 weight = 4
 
