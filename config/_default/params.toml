@@ -22,7 +22,7 @@ replyByEmail = false
 
 disableImageOptimization = true
 disableImageOptimizationMD = true
-disableTextInHeader = false
+disableTextInHeader = true
 # backgroundImageWidth = 1200
 
 # defaultBackgroundImage = "IMAGE.jpg" # used as default for background images
