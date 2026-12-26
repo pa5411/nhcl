@@ -64,34 +64,40 @@ name = "Services"
 weight = 2
 
 [[main]]
+name = "Loan Books"
+parent = "Services"
+pageRef = "Loan Books"
+weight = 1
+
+[[main]]
 name = "Computers & WiFi"
 parent = "Services"
 pageRef = "computing"
-weight = 1
+weight = 2
 
 [[main]]
 name = "Printing"
 parent = "Services"
 pageRef = "printing"
-weight = 2
+weight = 3
 
 [[main]]
 name = "Photocopying"
 parent = "Services"
 pageRef = "photocopying"
-weight = 3
+weight = 4
 
 [[main]]
 name = "Scanning"
 parent = "Services"
 pageRef = "scanning"
-weight = 4
+weight = 5
 
 [[main]]
 name = "Event Spaces"
 parent = "Services"
 pageRef = "Event Spaces"
-weight = 5
+weight = 6
 
 [[main]]
 name = "Visit"
