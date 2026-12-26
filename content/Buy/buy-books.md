@@ -8,6 +8,9 @@ showWordCount = false
 showReadingTime = false
 showRelatedContent = false
 showPagination = false
+showZenMode = false
+showTableOfContents = false
+layout = "simple"
 +++
 
 ## Overview 
