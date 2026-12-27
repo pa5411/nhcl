@@ -112,10 +112,8 @@ We have a small collection of biographies written for children, covering the liv
 
 <br>
 
-{{< alert icon="info" >}}
-**Looking for Harry Potter or Percy Jackson?**
-
-All books in both series are kept in our Teen Fiction section rather than Junior Fiction.
+{{< alert >}}
+**Looking for *Harry Potter* or *Percy Jackson*?** All books in both series are kept in our Teen Fiction section.
 {{< /alert >}}
 
 ---
