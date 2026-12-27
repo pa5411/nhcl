@@ -64,9 +64,9 @@ name = "Services"
 weight = 2
 
 [[main]]
-name = "Loan Books"
+name = "Books & Reading"
 parent = "Services"
-pageRef = "Loan Books"
+pageRef = "Books and Reading"
 weight = 1
 
 [[main]]
