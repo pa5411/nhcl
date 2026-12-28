@@ -74,7 +74,7 @@ We offer B&W (black and white) and colour printing onto both A4 and A3 paper for
   {{< /accordionItem >}}
 
   {{< accordionItem title="Do you suppport WiFi printing?" >}}
-  We do not WiFi printing. 
+  We do not support this functionality. 
   {{< /accordionItem >}}
 
 {{< /accordion >}}
