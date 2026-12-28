@@ -11,13 +11,18 @@
 # ordered by weight from lowest to highest.
 
 [[main]]
-name = "News"
-pageRef = "News"
+name = "Home"
+pageRef = "/"
 weight = 1
 
 [[main]]
+name = "News"
+pageRef = "News"
+weight = 2
+
+[[main]]
 name = "Buy"
-weight = 3
+weight = 4
 
 [[main]]
 name = "Buy Books via eBay 🔗"
@@ -33,7 +38,7 @@ weight = 2
 
 [[main]]
 name = "Donate"
-weight = 4
+weight = 5
 
 [[main]]
 name = "Donate via PayPal 🔗"
@@ -61,7 +66,7 @@ weight = 3
 
 [[main]]
 name = "Services"
-weight = 2
+weight = 3
 
 [[main]]
 name = "Books & Reading"
@@ -102,12 +107,12 @@ weight = 6
 [[main]]
 name = "Visit"
 pageRef = "Visit"
-weight = 5
+weight = 6
 
 [[main]]
 name = "About"
 pageRef = "About"
-weight = 6
+weight = 7
 
 #[[main]]
 #  name = "example sub-menu 1"
