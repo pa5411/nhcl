@@ -12,17 +12,13 @@ series = ["Computing Facilities"]
 series_order = 2
 +++
 
-## Overview 
-
 {{< lead >}}
 Use our printing facilities
 {{< /lead >}}
 
-## Printing
+## Printing Costs
 
 We offer B&W (black and white) and colour printing onto both A4 and A3 paper for a small fee, depending on the printing job.
-
-### Printing costs
 
 {{< tabs >}}
 
@@ -46,8 +42,7 @@ We offer B&W (black and white) and colour printing onto both A4 and A3 paper for
 
 {{< /tabs >}}
 
-
-### How to print
+## How to print
 
 > [!TIP]
 > We can provide assistance at any point if needed.
@@ -60,7 +55,7 @@ We offer B&W (black and white) and colour printing onto both A4 and A3 paper for
 {{< step number="5" title="Talk to a volunteer" >}}A volunteer will print your document at the printer{{< /step >}}
 {{< /steps >}}
 
-### Printer FAQs
+## Printer FAQs
 
 {{< accordion mode="collapse" separated=true >}}
   {{< accordionItem title="Can I print something directly from my phone or laptop?" >}}

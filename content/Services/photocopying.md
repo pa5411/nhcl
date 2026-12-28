@@ -12,15 +12,11 @@ series = ["Computing Facilities"]
 series_order = 3
 +++
 
-## Overview 
-
 {{< lead >}}
 Use our photocopying facilities
 {{< /lead >}}
 
-## Photocopying
-
-### Photocopying costs
+## Photocopying Costs
 
 This is the same as the printing costs.
 
@@ -46,7 +42,7 @@ This is the same as the printing costs.
 
 {{< /tabs >}}
 
-### How to photocopy
+## How to photocopy
 
 {{< steps >}}
 {{< step number="1" title="Prepare the documents" >}}Please remove items such as staples and paperclips, and have the documents prepared in the correct order{{< /step >}}

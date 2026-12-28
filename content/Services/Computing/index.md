@@ -16,8 +16,6 @@ layoutBackgroundBlur = true
 layoutBackgroundHeaderSpace = false
 +++
 
-## Overview 
-
 {{< lead >}}
 Use our computer facilities
 {{< /lead >}}

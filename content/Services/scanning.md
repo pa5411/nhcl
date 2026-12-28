@@ -12,19 +12,15 @@ series = ["Computing Facilities"]
 series_order = 4
 +++
 
-## Overview 
-
 {{< lead >}}
 Use our scanning facilities
 {{< /lead >}}
 
-## Scanning
-
-### Scanning costs
+## Scanning Costs
 
 A flat fee of `20p` for black and white or colour and a reasonable number of documents to scan.
 
-### How to scan
+## How to scan
 
 {{< steps >}}
 {{< step number="1" title="Prepare the documents" >}}Please remove items such as staples and paperclips, and have the documents prepared in the correct order{{< /step >}}
