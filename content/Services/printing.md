@@ -62,14 +62,24 @@ We offer B&W (black and white) and colour printing onto both A4 and A3 paper for
 
 ### Printer FAQs
 
-{{< accordion mode="collapse" >}}
+{{< accordion mode="collapse" separated=true >}}
   {{< accordionItem title="Can I print something directly from my phone or laptop?" >}}
-  We do not offer WiFi printing. 
+  We do not support this functionality.
   
-  However, if you are unable to log into one of our computers to access your documents, you can send your document(s) from your device to our secure email address. We can then print the documents and will delete the email immediately afterwards.  
+  > [!TIP]
+  > If you are unable to log into one of our computers to access your documents, you can send your document(s) from your device to our private email address. We can then print the documents and will delete the email immediately afterwards.  
   {{< /accordionItem >}}
 
   {{< accordionItem title="Can I print something directly from a USB stick?" >}}
   Yes, all of our computers have USB Type A and USB Type C ports.
   {{< /accordionItem >}}
+
+  {{< accordionItem title="Can I print to photographic/ photo grade paper?" >}}
+  We do not offer printing services to print photos onto photographic/ photo grade paper nor do we permit patrons to use their own such paper for printing. 
+  {{< /accordionItem >}}
+
+  {{< accordionItem title="Do you suppport WiFi printing?" >}}
+  We do not WiFi printing. 
+  {{< /accordionItem >}}
+
 {{< /accordion >}}
