@@ -33,7 +33,7 @@ Our computers are free of charge to use and available on a first come, first ser
 > [!IMPORTANT]
 > Library membership is not required to use the computers, but we do have a fair usage and access policy. 
 
-{{< feature-grid columns="3" >}}
+{{< feature-grid columns="2" >}}
 {{< feature title="Internet Browsing" >}}
 Browse the internet at blazing fast speed!
 {{< /feature >}}
@@ -43,7 +43,7 @@ Fill out forms and write CVs.
 {{< feature title="Printing" >}}
 Print documents, images, forms etc! 
 {{< /feature >}}
+{{< feature title="Software" >}}
+Microsoft Office 365, Adobe Acrobat Reader, Google Chrome
+{{< /feature >}}
 {{< /feature-grid >}}
-
-Software:
-`Microsoft Office`, `Adobe Reader`, `Google Chrome`.
