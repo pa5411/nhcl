@@ -1,5 +1,5 @@
 +++
-title = 'Computer and WiFi Facilities'
+title = 'Computers and WiFi'
 date = 2026-08-14T07:07:07+01:00
 draft = false
 showAuthor = false
