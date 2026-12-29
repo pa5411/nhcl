@@ -25,3 +25,11 @@
   margin-left: auto;
   margin-right: auto;
 }
+
+/* Fix blurry zoomed images in Safari/WebKit */
+.medium-zoom-image--opened {
+  will-change: auto !important;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  image-rendering: pixelated;
+}
