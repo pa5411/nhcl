@@ -31,5 +31,5 @@
   will-change: auto !important;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
-  image-rendering: pixelated;
+  image-rendering: smooth;
 }
