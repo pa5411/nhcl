@@ -33,7 +33,7 @@ weight = 1
 [[main]]
 name = "Buy Books (in Library)"
 parent="Buy"
-pageref = "Books"
+pageref = "Buy Books"
 weight = 2
 
 [[main]]
@@ -55,7 +55,7 @@ weight = 2
 [[main]]
 name = "Donate Books"
 parent="Donate"
-pageref = "donate-books" 
+pageref = "Donate Books" 
 weight = 3
 
 # [[main]]
@@ -77,25 +77,25 @@ weight = 1
 [[main]]
 name = "Computers & WiFi"
 parent = "Services"
-pageRef = "computing"
+pageRef = "Computing"
 weight = 2
 
 [[main]]
 name = "Printing"
 parent = "Services"
-pageRef = "printing"
+pageRef = "Printing"
 weight = 3
 
 [[main]]
 name = "Photocopying"
 parent = "Services"
-pageRef = "photocopying"
+pageRef = "Photocopying"
 weight = 4
 
 [[main]]
 name = "Scanning"
 parent = "Services"
-pageRef = "scanning"
+pageRef = "Scanning"
 weight = 5
 
 [[main]]
