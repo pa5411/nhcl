@@ -119,6 +119,12 @@ name = "About"
 weight = 8
 
 [[main]]
+name = "Our History"
+parent = "About"
+pageRef = "Our History"
+weight = 1
+
+[[main]]
 name = "Our Supporters"
 parent = "About"
 pageRef = "Our Supporters"
