@@ -111,8 +111,13 @@ weight = 6
 
 [[main]]
 name = "About"
-pageRef = "About"
 weight = 7
+
+[[main]]
+name = "Our Supporters"
+parent = "About"
+pageRef = "Our Supporters"
+weight = 2
 
 #[[main]]
 #  name = "example sub-menu 1"
