@@ -24,19 +24,19 @@ This is the same as the printing costs.
 
     {{< tab label="A4 Paper" >}}
         {{< stats columns="4">}}
-            {{< stat-nolabel value="20p" >}}Single-sided black & white A4 print.{{< /stat-nolabel >}}
-            {{< stat-nolabel value="40p" >}}Double-sided black & white A4 print.{{< /stat-nolabel >}}
-            {{< stat-nolabel value="60p" >}}Single-sided colour A4 print.{{< /stat-nolabel >}}
-            {{< stat-nolabel value="£1.20" >}}Double-sided colour A4 print.{{< /stat-nolabel >}}
+            {{< stat value="20p" label="Single-sided black & white A4 print">}}{{< /stat >}}
+            {{< stat value="40p" label="Double-sided black & white A4 print" >}}{{< /stat >}}
+            {{< stat value="60p" label="Single-sided colour A4 print">}}{{< /stat >}}
+            {{< stat value="£1.20" label="Double-sided colour A4 print">}}{{< /stat >}}
         {{< /stats >}}
     {{< /tab >}}
 
     {{< tab label="A3 Paper" >}}
         {{< stats columns="4">}}
-            {{< stat-nolabel value="£1" >}}Single-sided black & white A3 print.{{< /stat-nolabel >}}
-            {{< stat-nolabel value="£2" >}}Double-sided black & white A3 print.{{< /stat-nolabel >}}
-            {{< stat-nolabel value="£2" >}}Single-sided colour A3 print.{{< /stat-nolabel >}}
-            {{< stat-nolabel value="£4" >}}Double-sided colour A3 print.{{< /stat-nolabel >}}
+            {{< stat value="£1" label="Single-sided black & white A3 print" >}}{{< /stat >}}
+            {{< stat value="£2" label="Double-sided black & white A3 print">}}{{< /stat >}}
+            {{< stat value="£2" label="Single-sided colour A3 print" >}}{{< /stat >}}
+            {{< stat value="£4" label="Double-sided colour A3 print" >}}{{< /stat >}}
         {{< /stats >}}
     {{< /tab >}}
 
