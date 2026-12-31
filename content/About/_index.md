@@ -1,5 +1,5 @@
 +++
-title = "Services"
+title = "About"
 excludeFromSearch = true
 
 [build]
