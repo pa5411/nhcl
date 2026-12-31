@@ -110,8 +110,13 @@ pageRef = "Visit"
 weight = 6
 
 [[main]]
-name = "About"
+name = "Get In Touch"
+pageRef = "Get In Touch"
 weight = 7
+
+[[main]]
+name = "About"
+weight = 8
 
 [[main]]
 name = "Our Supporters"
