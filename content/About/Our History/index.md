@@ -103,23 +103,7 @@ As ever all the volunteers who helped to clean and tidy up the entire Library, r
 We graciously received funding from the local council to embark on an unprecedented refurbishment of the children's area of the Library. Solar film on the windows, a new lick of paint, new shelving, new flooring, display units and an autism-friendly sensory board. No stone was left unturned. 
 <br/>
 <br/>
-{{< gallery >}}
-  <img src="images/home-gallery-refurb/refurb-1.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-2.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-3.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-4.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-5.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-6.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-7.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-8.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-9.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-10.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-11.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-12.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-13.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-14.jpg" class="grid-w20" />
-  <img src="images/home-gallery-refurb/refurb-15.jpg" class="grid-w20" />
-{{< /gallery >}}
+{{< carousel images="images/home-gallery-refurb/*" >}}
 
 {{< /timelineItem >}}
 
