@@ -16,6 +16,7 @@ showPagination = false
 Until 2015, North Harrow Community Library was part of the Harrow Library Services, run by Harrow Council. Many of our visitors and volunteers have fond memories of the Library during this time. But in June 2015, North Harrow Library was closed following government cuts. These cuts saw the loss of four libraries in Harrow alone.
 <br/><br/><br/>
 {{< cta url="https://www.harrowtimes.co.uk/news/13336940.library-closures-a-bitter-disappointment-as-books-sold-off-and-staff-face-redundancy/" label="[Harrow Times] North Harrow Library Closure" style="outline" >}}
+<br>
 {{< cta url="https://www.bbc.co.uk/news/uk-england-35707956" label="[BBC] UK Library Closures" style="outline" >}}
 {{< /timelineItem >}}
 
@@ -69,9 +70,8 @@ It was wth great sadness that we announced the passing of one of our volunteers,
 A library space and a community space is important for all individuals in society. Our volunteers give up their time and energy because they believe in this, as do all who support and donate to us. After two more lockdown closures, we fully reopened in April 2021, with Covid-secure measures in place.
 {{< /timelineItem >}}
 
-{{< timelineItem icon="lightbulb" header="May it be a light for you in dark places, when all other lights go out..." badge="15th January 2022" >}}
+{{< timelineItem icon="lightbulb" header="New lights" badge="15th January 2022" >}}
 We reopened the Library in the new year with brighter LED lights thanks to:
-
 {{< feature-grid>}}
 {{< feature title="Funding">}}
 Headstone South Councillors committed `£2000` from the Neighbourhood Community Infrastructure Levy.
@@ -83,6 +83,8 @@ Thea Lighting MK1 Electrical and Creative Ceilings for carrying out the construc
 As ever all the volunteers who helped to clean and tidy up the entire Library, ready for its reopening post Christmas.
 {{< /feature >}}
 {{< /feature-grid >}}
+
+{{< typeit >}}May it be a light for you in dark places, when all other lights go out...{{< /typeit >}}
 
 {{< figure
     src="images/light.jpg"
@@ -121,7 +123,7 @@ We graciously received funding from the local council to embark on an unpreceden
 We graciously received funding from the local council to embark on an unprecedented refurbishment of the children's area of the Library. Solar film on the windows, a new lick of paint, new shelving, new flooring, display units and an autism-friendly sensory board. No stone was left unturned. 
 <br/>
 <br/>
-{{< cta url="https://www.bookspaceforschools.co.uk/case-studies/north-harrow-community-library/" label="[Book Space for Schools] North Harrow Community Library Case Study" style="outline" >}}
+{{< cta url="https://www.bookspaceforschools.co.uk/case-studies/north-harrow-community-library/" label="[Book Space for Schools] Library Case Study" style="outline" >}}
 
 {{< /timelineItem >}}
 </div>
