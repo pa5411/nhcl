@@ -1,0 +1,18 @@
+{{ $library := hugo.Data.library }}
+
+<table>
+  <thead>
+    <tr>
+      <th>Day</th>
+      <th>Hours</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{ range $library.hours }}
+    <tr>
+      <td>{{ .day }}</td>
+      <td>{{ .time }}</td>
+    </tr>
+    {{ end }}
+  </tbody>
+</table>

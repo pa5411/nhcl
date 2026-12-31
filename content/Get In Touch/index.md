@@ -15,7 +15,22 @@ Have a question, want to volunteer, or planning a visit? We'd love to hear from 
 {{< /lead >}}
 
 > [!TIP]
-> See the [Visit page]({{< relref "/visit.md" >}}) for our address, directions and opening hours.
+> See the [Visit page]({{< relref "/visit.md" >}}) for more information on directions and planning your visit.
+
+## Address
+
+{{< library-address >}}
+
+{{< button href="https://www.google.com/maps/d/embed?mid=1xPfZ1IjVtDZtCEKEOwgM_c7ePTR2kizJ&ehbc=2E312F" target="_blank" >}}
+View on Google Maps
+{{< /button >}}
+
+## Opening Hours
+
+> [!TIP]
+> The Library is also available for hire any day of the week. Please email for enquiries and availability.
+
+{{< library-hours >}}
 
 ## Contact Details
 
