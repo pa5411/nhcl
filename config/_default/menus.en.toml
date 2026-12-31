@@ -33,7 +33,7 @@ weight = 1
 [[main]]
 name = "Buy Books (in Library)"
 parent="Buy"
-pageref = "buy-books-in-the-library"
+pageref = "Books"
 weight = 2
 
 [[main]]
