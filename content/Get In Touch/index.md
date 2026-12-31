@@ -48,7 +48,7 @@ tel:+442080628418
 [northharrowlibrary@gmail.com](mailto:northharrowlibrary@gmail.com)
 {{< /feature >}}
 
-{{< feature icon="users" title="Volunteering" >}}
+{{< feature title="Volunteering" >}}
 [northharrowlibraryvolunteer@gmail.com](mailto:northharrowlibraryvolunteer@gmail.com)
 {{< /feature >}}
 

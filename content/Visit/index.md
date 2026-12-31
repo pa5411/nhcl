@@ -36,7 +36,7 @@ View on Google Maps
 ## Getting Here
 
 {{< feature-grid >}}
-{{< feature title="Tube" icon="train" url="https://tfl.gov.uk/tube/stop/940GZZLUNHA/north-harrow-underground-station/" >}}
+{{< feature title="Tube" url="https://tfl.gov.uk/tube/stop/940GZZLUNHA/north-harrow-underground-station/" >}}
 The Library is a two minute walk from North Harrow tube station.
 {{< /feature >}}
 {{< feature title="Bus" url="https://tfl.gov.uk/maps/bus?Input=North+Harrow+Underground+Station&InputGeolocation=51.584872%2C-0.362408">}}

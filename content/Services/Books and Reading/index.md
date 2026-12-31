@@ -20,19 +20,19 @@ Whether you're looking for a particular author, something new to read or books o
 
 {{< feature-grid columns="2" >}}
 
-{{< feature icon="book-open" title="Children's Books" url="#childrens-books" label="Explore collection" >}}
+{{< feature title="Children's Books" url="#childrens-books" label="Explore collection" >}}
 Picture books, easy stories, junior fiction, comics, fairy tales and non-fiction.
 {{< /feature >}}
 
-{{< feature icon="book-marked" title="Teen & Young Adult Books" url="#teen-young-adult-books" label="Explore collection" >}}
+{{< feature title="Teen & Young Adult Books" url="#teen-young-adult-books" label="Explore collection" >}}
 Teen fiction, including popular series, graphic novels and a selection of manga.
 {{< /feature >}}
 
-{{< feature icon="library-big" title="Adult Books" url="#adult-books" label="Explore collection" >}}
+{{< feature title="Adult Books" url="#adult-books" label="Explore collection" >}}
 Fiction, non-fiction, biographies and books covering local history.
 {{< /feature >}}
 
-{{< feature icon="languages" title="Books in Other Languages" url="#books-in-other-languages" label="Explore collection" >}}
+{{< feature icon="globe" title="Books in Other Languages" url="#books-in-other-languages" label="Explore collection" >}}
 Books in Chinese, Gujarati, Polish, Romanian and Tamil.
 {{< /feature >}}
 
