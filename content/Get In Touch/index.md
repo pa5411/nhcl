@@ -38,7 +38,7 @@ View on Google Maps
 
 ## Contact Details
 
-{{< feature-grid columns="2" >}}
+{{< feature-grid columns="3" >}}
 
 {{< feature icon="phone" title="Telephone" >}}
 tel:+442080628418
