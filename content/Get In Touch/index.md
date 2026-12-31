@@ -63,3 +63,4 @@ Keep up to date with all the latest news, activities and events at the Library.
 - [Facebook](https://www.facebook.com/Nharrowlibrary/?locale=en_GB) {{< icon "link" >}}
 - [Instagram](https://www.instagram.com/northharrowcommunitylibrary/?hl=en-gb) {{< icon "link" >}}
 - [YouTube](https://www.youtube.com/channel/UCuDm3M8bjQinUAm_8OEf76w) {{< icon "link" >}}
+- [Twitter](https://x.com/Nharrowlibrary) {{< icon "link" >}}
