@@ -22,12 +22,16 @@ Plan your visit!
 View on Google Maps
 {{< /button >}}
 
+---
+
 ## Opening Hours
 
 > [!TIP]
 > The Library is also available for hire any day of the week. Please email for enquiries and availability.
 
 {{< library-hours >}}
+
+---
 
 ## Getting Here
 
@@ -49,9 +53,13 @@ Bicycle lanes exist along Imperial Drive and the A404 Pinner Road.
 {{< /feature >}}
 {{< /feature-grid >}}
 
+---
+
 ## Car Parking
 
 The Library has 4 parking spaces available for patrons to use during their visit. Please be prepared to park at a different location if necessary. The nearest public car park is “Cambridge Road” and has a total of 150 spaces available. Its entrance is via the A404, located just opposite the local gym. 
+
+---
 
 ## Accessibility 
 

@@ -25,12 +25,16 @@ Have a question, want to volunteer, or planning a visit? We'd love to hear from 
 View on Google Maps
 {{< /button >}}
 
+---
+
 ## Opening Hours
 
 > [!TIP]
 > The Library is also available for hire any day of the week. Please email for enquiries and availability.
 
 {{< library-hours >}}
+
+---
 
 ## Contact Details
 
