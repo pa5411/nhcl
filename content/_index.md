@@ -18,8 +18,6 @@ A library for everyone!
 
 ## Our History
 
-<div id="dynamic-timeline-container">
-
 {{< timeline >}}
 
 {{< timelineItem icon="star" header="Library Closure" badge="up to 2015" >}}
@@ -141,84 +139,3 @@ Come along and see what we will do next.
 {{< /timelineItem >}}
 
 {{< /timeline >}}
-</div>
-
-<script>
-function initDynamicTimeline()
-{
-    const container = document.getElementById("dynamic-timeline-container");
-    if (!container)
-    {
-        return;
-    }
-
-    let bgElement = document.getElementById("dynamic-scroll-bg");
-    if (!bgElement)
-    {
-        bgElement = document.createElement("div");
-        bgElement.id = "dynamic-scroll-bg";
-        document.body.appendChild(bgElement);
-    }
-
-    const items = document.querySelectorAll(".timeline-scroll-trigger");
-    const activeElements = new Set();
-    let clearImageTimeout = null;
-
-    const observerOptions =
-    {
-        root: null,
-        rootMargin: "-30% 0px -30% 0px",
-        threshold: 0.1
-    };
-
-    const observer = new IntersectionObserver(function (entries)
-    {
-        entries.forEach(entry =>
-        {
-            if (entry.isIntersecting)
-            {
-                activeElements.add(entry.target);
-
-                if (clearImageTimeout)
-                {
-                    clearTimeout(clearImageTimeout);
-                }
-
-                const newBg = entry.target.getAttribute("data-background");
-                if (newBg)
-                {
-                    bgElement.style.backgroundImage = "url('" + newBg + "')";
-                    bgElement.classList.add("is-active");
-                }
-            }
-            else
-            {
-                activeElements.delete(entry.target);
-
-                if (activeElements.size === 0)
-                {
-                    bgElement.classList.remove("is-active");
-
-                    clearImageTimeout = setTimeout(function ()
-                    {
-                        if (activeElements.size === 0)
-                        {
-                            bgElement.style.backgroundImage = "none";
-                        }
-                    }, 800);
-                }
-                else
-                {
-                    const remainingElement = Array.from(activeElements).pop();
-                    const fallbackBg = remainingElement.getAttribute("data-background");
-                    bgElement.style.backgroundImage = "url('" + fallbackBg + "')";
-                }
-            }
-        });
-    }, observerOptions);
-
-    items.forEach(item => observer.observe(item));
-}
-
-document.addEventListener("DOMContentLoaded", initDynamicTimeline);
-</script>
