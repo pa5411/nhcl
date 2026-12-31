@@ -15,9 +15,13 @@ showPagination = false
 {{< timelineItem icon="star" header="Library Closure" badge="up to 2015" >}}
 Until 2015, North Harrow Community Library was part of the Harrow Library Services, run by Harrow Council. Many of our visitors and volunteers have fond memories of the Library during this time. But in June 2015, North Harrow Library was closed following government cuts. These cuts saw the loss of four libraries in Harrow alone.
 <br/><br/><br/>
-{{< cta url="https://www.harrowtimes.co.uk/news/13336940.library-closures-a-bitter-disappointment-as-books-sold-off-and-staff-face-redundancy/" label="[Harrow Times] North Harrow Library Closure" style="outline" >}}
-<br>
-{{< cta url="https://www.bbc.co.uk/news/uk-england-35707956" label="[BBC] UK Library Closures" style="outline" >}}
+{{< button href="https://www.harrowtimes.co.uk/news/13336940.library-closures-a-bitter-disappointment-as-books-sold-off-and-staff-face-redundancy/" target="_blank" >}}
+{{< icon "link" >}} [Harrow Times] North Harrow Library Closure
+{{< /button >}}
+<br><br>
+{{< button href="https://www.bbc.co.uk/news/uk-england-35707956" target="_blank" >}}
+{{< icon "link" >}} [BBC] UK Library Closures
+{{< /button >}}
 {{< /timelineItem >}}
 
 {{< timelineItem icon="star" header="A Crazy Plan" badge="2015-2018" >}}
@@ -123,7 +127,9 @@ We graciously received funding from the local council to embark on an unpreceden
 We graciously received funding from the local council to embark on an unprecedented refurbishment of the children's area of the Library. Solar film on the windows, a new lick of paint, new shelving, new flooring, display units and an autism-friendly sensory board. No stone was left unturned. 
 <br/>
 <br/>
-{{< cta url="https://www.bookspaceforschools.co.uk/case-studies/north-harrow-community-library/" label="[Book Space for Schools] Library Case Study" style="outline" >}}
+{{< button href="https://www.bookspaceforschools.co.uk/case-studies/north-harrow-community-library/" target="_blank" >}}
+{{< icon "link" >}} [Book Space for Schools] Library Case Study
+{{< /button >}}
 
 {{< /timelineItem >}}
 </div>
