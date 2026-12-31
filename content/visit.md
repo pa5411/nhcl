@@ -10,13 +10,11 @@ showRelatedContent = false
 showPagination = false
 +++
 
-## Overview 
-
 {{< lead >}}
 Plan your visit!
 {{< /lead >}}
 
-### Address 
+## Address 
 
 **North Harrow Community Library**  
 429–433 Pinner Road  
@@ -27,7 +25,7 @@ HA1 4HN
 View on Google Maps
 {{< /button >}}
 
-### Opening hours
+## Opening hours
 
 > [!TIP]
 > The Library is also available for hire any day of the week. Please email for enquiries and availability.
