@@ -28,7 +28,6 @@ The North Harrow Library Trust was formed to keep North Harrow Library open. But
 The hard work had only just begun. Having been shut since 2015, there were three years’ worth of dust to clear. Then a million other tasks: organising the books; setting up a brand-new computer record system for the library catalogue; liaising with the local community and businesses; everything was done and is done by unpaid volunteers giving up their time for free.
 {{< /timelineItem >}}
 
-<div class="timeline-scroll-trigger" data-background="images/home-gallery/library-fun-day-6.jpg">
 {{< timelineItem icon="star" header="Grand Reopening" badge="September 2018" >}}
 
 We opened our doors to the public in September 2018 – a new chapter in the life of the Library. Visitors to our Library were welcomed over the threshold to enjoy the community space our volunteers had rebuilt. They could join Rhyme Time, led by our fantastic volunteer storyteller. They could take out books, use our computers, attend events with authors and join classes that were held at the Library. At every visit, they would meet our friendly volunteers who give up their time to ensure everyone has access to library services.
@@ -39,7 +38,6 @@ We opened our doors to the public in September 2018 – a new chapter in the lif
 {{< timelineItem icon="star" header="Harrow Heroes" badge="September 2019" >}}
 Winners of the 'Bringing People Together' award!
 {{< /timelineItem >}}
-</div>
 
 {{< timelineItem icon="star" header="Moving Online" badge="March 2020" >}}
 In March 2020, North Harrow Library was again forced to close, this time due to lockdown. But we were not going to leave our members on their own. So during this time, our tireless volunteers worked hard to maintain that sense of community that is so essential to life here in Harrow. Events that would usually take place in the Library, such as Rhyme Time and author visits, were moved online. Our YouTube channel kept people informed and entertained. We stayed in touch through Instagram, Facebook and Twitter.
@@ -57,7 +55,6 @@ It was wth great sadness that we announced the passing of one of our volunteers,
   <img src="images/home-gallery-neeta/neeta3.jpg" class="grid-w33" />
 {{< /gallery >}}
 {{< /timelineItem >}}
-
 
 {{< timelineItem icon="star" header="Reopening in Covid" badge="2021" >}}
 A library space and a community space is important for all individuals in society. Our volunteers give up their time and energy because they believe in this, as do all who support and donate to us. After two more lockdown closures, we fully reopened in April 2021, with Covid-secure measures in place.
@@ -98,9 +95,6 @@ The Library collaborates with the <a href="https://www.rnib.org.uk/" target="_bl
 
 {{< /timelineItem >}}
 
-
-
-<div class="timeline-scroll-trigger" data-background="images/library-reopening.jpg">
 {{< timelineItem icon="star" header="Children's Library Refurbishment Plan" badge="2025" >}}
 We graciously received funding from the local council to embark on an unprecedented refurbishment of the children's area of the Library. Solar film on the windows, a new lick of paint, new shelving, new flooring, display units and an autism-friendly sensory board. No stone was left unturned. 
 <br/>
@@ -123,7 +117,6 @@ And finally after a lot of hard work...
 {{< /button >}}
 
 {{< /timelineItem >}}
-</div>
 
 {{< timelineItem icon="star" header="The Future" badge="present" >}}
 Come along and see what we will do next.
