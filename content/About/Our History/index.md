@@ -89,6 +89,19 @@ As ever all the volunteers who helped to clean and tidy up the entire Library, r
     >}}
 {{< /timelineItem >}}
 
+{{< timelineItem icon="music" header="RNIB Podcast" badge="11th December 2024" >}}
+The Library collaborates with the <a href="https://www.rnib.org.uk/" target="_blank" rel="noopener noreferrer">RNIB {{< icon "link" >}}</a> (Royal National Institute for the Blind) for the last year, providing peer-to-peer support for the visually impaired. 
+<br><br>
+<audio controls class="w-full">
+  <source src="audio/vi-group-at-north-harrow-community-library.mp3" type="audio/mpeg">
+</audio>
+
+{{< linkCard url="https://audioboom.com/posts/8621650-vi-group-at-north-harrow-community-library?playlist_direction=forward" description="RNIB Connect Radio" >}}
+
+{{< /timelineItem >}}
+
+
+
 <div class="timeline-scroll-trigger" data-background="images/library-reopening.jpg">
 {{< timelineItem icon="star" header="Children's Library Refurbishment Plan" badge="2025" >}}
 We graciously received funding from the local council to embark on an unprecedented refurbishment of the children's area of the Library. Solar film on the windows, a new lick of paint, new shelving, new flooring, display units and an autism-friendly sensory board. No stone was left unturned. 
