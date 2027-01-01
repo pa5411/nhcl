@@ -110,9 +110,15 @@ We graciously received funding from the local council to embark on an unpreceden
 {{< /timelineItem >}}
 
 {{< timelineItem icon="star" header="Children's Library Grand Reopening" badge="10th November 2025" >}}
-We graciously received funding from the local council to embark on an unprecedented refurbishment of the children's area of the Library. Solar film on the windows, a new lick of paint, new shelving, new flooring, display units and an autism-friendly sensory board. No stone was left unturned. 
-<br/>
-<br/>
+{{< typeit 
+  speed=50
+  breakLines=false
+  loop=false
+>}}
+And finally after a lot of hard work...
+{{< /typeit >}}
+{{< carousel images="images/home-gallery-refurb-reopen/*" >}}
+
 {{< button href="https://www.bookspaceforschools.co.uk/case-studies/north-harrow-community-library/" target="_blank" >}}Book Space for Schools {{< icon "link" >}}
 {{< /button >}}
 
