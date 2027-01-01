@@ -35,16 +35,7 @@ The hard work had only just begun. Having been shut since 2015, there were three
 
 We opened our doors to the public in September 2018 – a new chapter in the life of the Library. Visitors to our Library were welcomed over the threshold to enjoy the community space our volunteers had rebuilt. They could join Rhyme Time, led by our fantastic volunteer storyteller. They could take out books, use our computers, attend events with authors and join classes that were held at the Library. At every visit, they would meet our friendly volunteers who give up their time to ensure everyone has access to library services.
 <br/><br/><br/>
-{{< gallery >}}
-  <img src="images/home-gallery/library-is-open.jpg" class="grid-w33" />
-  <img src="images/home-gallery/campaign-library.png" class="grid-w33" />
-  <img src="images/home-gallery/library-fun-day.jpg" class="grid-w33" />
-  <img src="images/home-gallery/library-fun-day-2.jpg" class="grid-w33" />
-  <img src="images/home-gallery/library-fun-day-3.jpg" class="grid-w33" />
-  <img src="images/home-gallery/library-fun-day-4.jpg" class="grid-w33" />
-  <img src="images/home-gallery/library-fun-day-5.jpg" class="grid-w33" />
-  <img src="images/home-gallery/library-fun-day-6.jpg" class="grid-w33" />>
-{{< /gallery >}}
+{{< carousel images="images/home-gallery-reopening-2018/*" >}}
 {{< /timelineItem >}}
 
 {{< timelineItem icon="star" header="Harrow Heroes" badge="September 2019" >}}
