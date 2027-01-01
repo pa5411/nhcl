@@ -118,6 +118,12 @@ And finally after a lot of hard work...
 
 {{< /timelineItem >}}
 
+{{< timelineItem icon="pencil" header="Better Than Banksy" badge="May 2026" >}}
+A mural arrives...
+
+{{< carousel images="images/mural/*" >}}
+{{< /timelineItem >}}
+
 {{< timelineItem icon="star" header="The Future" badge="present" >}}
 Come along and see what we will do next.
 {{< /timelineItem >}}
